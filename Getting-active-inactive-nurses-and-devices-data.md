@@ -61,3 +61,4 @@ The value of `deviceId` and `nurseId` in the response are just reference ids to 
 ```
 
 Mapping out the active(or inactive) nurses and devices should be straight forward from here.
+> Note: Inactive infusions are infusion with the status of either `ended` or `terminated`
